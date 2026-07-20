@@ -53,7 +53,7 @@ function renderTodos() {
 
 // EDIT
 function editTodo(index) {
-  const newText = prompt('Task edit karo:', todos[index]);
+  const newText = prompt('Edit task:', todos[index]);
   if (newText !== null && newText.trim() !== '') {
     todos[index] = newText.trim();
     renderTodos();
